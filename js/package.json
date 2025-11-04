@@ -1,0 +1,13 @@
+{
+    "name": "cineapp",
+    "version": "1.0.0",
+    "description": "App de series y películas con TVMaze API",
+    "scripts": {
+      "sass:watch": "sass --watch styles/styles.scss:styles/styles.css",
+      "sass:build": "sass styles/styles.scss:styles/styles.css --style=compressed",
+      "dev": "sass --watch styles/styles.scss:styles/styles.css"
+    },
+    "devDependencies": {
+      "sass": "^1.66.1"
+    }
+  }

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineApp - Series y Películas</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <h1 class="logo">🎬 CineApp</h1>
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link active">Inicio</a></li>
+                <li><a href="series.html" class="nav-link">Series</a></li>
+                <li><a href="peliculas.html" class="nav-link">Películas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <h2 class="hero-title">Encuentra Series y Películas Increíbles</h2>
+            <p class="hero-subtitle">Explora miles de títulos en nuestro catálogo</p>
+        </section>
+
+        <section class="search-section">
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Buscar series..." class="search-input">
+                <button id="searchBtn" class="search-btn">🔍 Buscar</button>
+            </div>
+        </section>
+
+        <section class="featured">
+            <h3 class="section-title">Series Populares</h3>
+            <div id="featuredShows" class="shows-grid">
+            </div>
+        </section>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Cargando contenido...</p>
+        </div>
+
+        <div class="error" id="error" style="display: none;">
+            <p>❌ Error al cargar los datos</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 CineApp - Hecho con TVMaze API</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

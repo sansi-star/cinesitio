@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Series - CineApp</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <h1 class="logo">🎬 CineApp</h1>
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="series.html" class="nav-link active">Series</a></li>
+                <li><a href="peliculas.html" class="nav-link">Películas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <h2 class="hero-title">Catálogo de Series</h2>
+            <p class="hero-subtitle">Descubre todas nuestras series disponibles</p>
+        </section>
+
+        <section class="filters">
+            <select id="genreFilter" class="filter-select">
+                <option value="">Todos los géneros</option>
+                <option value="Drama">Drama</option>
+                <option value="Comedy">Comedia</option>
+                <option value="Action">Acción</option>
+                <option value="Science-Fiction">Ciencia Ficción</option>
+            </select>
+        </section>
+
+        <section class="shows-container">
+            <div id="allShows" class="shows-grid">
+            </div>
+        </section>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Cargando series...</p>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="js/series.js"></script>
+</body>
+</html>
